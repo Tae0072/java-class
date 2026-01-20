@@ -2,7 +2,6 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/janva-study" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-db-shop" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/java-network-study" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/prodapp" vcs="Git" />
